@@ -51,16 +51,14 @@ export default function About() {
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
-            {/* Image placeholder */}
-            <div
-              className="rounded-3xl overflow-hidden aspect-square flex items-center justify-center"
-              style={{ background: 'linear-gradient(135deg, #fce4ec 0%, #f8bbd9 100%)' }}
-            >
-              {/* Replace with <img src="/src/assets/team.jpg" alt="Equipo Atomic Cleaning" loading="lazy" /> */}
-              <div className="text-center p-6">
-                <p className="text-[#c2185b] font-semibold text-sm">Foto del equipo aquí</p>
-                <p className="text-gray-400 text-xs mt-1">/src/assets/team.jpg</p>
-              </div>
+            {/* Team image */}
+            <div className="rounded-3xl overflow-hidden aspect-square">
+              <img
+                src="https://res.cloudinary.com/dywvkkqs4/image/upload/v1780426449/WhatsApp_Image_2026-06-02_at_2.52.17_PM_fycwf0.webp"
+                alt="Equipo Atomic Cleaning"
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
             </div>
 
             <div>

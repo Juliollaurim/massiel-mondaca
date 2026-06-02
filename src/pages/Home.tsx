@@ -2,6 +2,7 @@ import { Helmet } from 'react-helmet-async';
 import Hero from '../components/sections/Hero';
 import ValueProps from '../components/sections/ValueProps';
 import ServicesGrid from '../components/sections/ServicesGrid';
+import Gallery from '../components/sections/Gallery';
 import HowItWorks from '../components/sections/HowItWorks';
 import TestimonialsSection from '../components/sections/TestimonialsSection';
 import CtaBanner from '../components/sections/CtaBanner';
@@ -22,6 +23,7 @@ export default function Home() {
         <Hero />
         <ValueProps />
         <ServicesGrid />
+        <Gallery />
         <HowItWorks />
         <TestimonialsSection limit={3} />
         <CtaBanner />

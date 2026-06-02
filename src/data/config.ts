@@ -7,7 +7,7 @@ export const WHATSAPP_MESSAGE = 'Hola Atomic Cleaning, quiero cotizar un servici
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 
 export const CONTACT = {
-  email: 'contacto@atomicleaning.cl',       // <-- Reemplaza con tu email real
+  email: 'Mondacaronmassiell@gmail.com',
   phone: '+56 9 7968 8257',
   address: 'Santiago, Chile',
   commune: 'Providencia, Las Condes, Ñuñoa y comunas cercanas',

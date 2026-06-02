@@ -74,26 +74,15 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right: image placeholder */}
+          {/* Right: hero image */}
           <div className="relative hidden lg:block">
-            <div
-              className="rounded-3xl overflow-hidden shadow-2xl aspect-[4/3] flex items-center justify-center"
-              style={{ background: 'linear-gradient(135deg, #fce4ec 0%, #f8bbd9 100%)' }}
-            >
-              {/* Replace with <img src="/src/assets/hero.jpg" alt="Profesional de Atomic Cleaning en acción" loading="lazy" /> */}
-              <div className="text-center p-8">
-                <div
-                  className="w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4"
-                  style={{ backgroundColor: '#c2185b' }}
-                >
-                  <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
-                    <polyline points="9 22 9 12 15 12 15 22" />
-                  </svg>
-                </div>
-                <p className="text-[#c2185b] font-semibold text-sm">Reemplaza con tu foto del equipo</p>
-                <p className="text-gray-400 text-xs mt-1">/src/assets/hero.jpg</p>
-              </div>
+            <div className="rounded-3xl overflow-hidden shadow-2xl aspect-[4/3]">
+              <img
+                src="https://res.cloudinary.com/dywvkkqs4/image/upload/v1780426409/WhatsApp_Image_2026-06-02_at_2.52.16_PM_ajqa0p.webp"
+                alt="Profesional de Atomic Cleaning en acción"
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
             </div>
 
             {/* Floating badge */}
